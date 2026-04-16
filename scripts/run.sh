@@ -25,6 +25,7 @@ case "$COMMAND" in
   preview)
     echo "Starting preview server..." >&2
     npm install
+    npm run build
     npm run preview
     ;;
   *)
